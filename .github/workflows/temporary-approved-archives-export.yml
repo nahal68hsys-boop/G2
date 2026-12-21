@@ -13,7 +13,7 @@ jobs:
       - name: Checkout exact approved G02 repository revision
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.sha }}
+          ref: d7721be6adde4a26250616c5ad4f12b5e0834e4d
       - name: Extract and verify exact approved Group ZIPs
         shell: bash
         run: |
