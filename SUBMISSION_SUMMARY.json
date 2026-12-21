@@ -1,0 +1,55 @@
+{
+  "status": "SUBMITTED \u2014 READY FOR FINAL INDEPENDENT REVIEW",
+  "packageVersion": "1.1.5",
+  "g01Approved": false,
+  "g02Authorized": false,
+  "generatedAtUtc": "2026-12-21T03:07:35Z",
+  "runtime": {
+    "python": "3.11.2",
+    "node": "v22.24.0"
+  },
+  "artifacts": [
+    {
+      "file": "Local_Voice_G01_Design_Foundation_v1.1.5.zip",
+      "sizeBytes": 677997,
+      "sha256": "8dc98280b715e33b96d43bc43b5898b2d186986f0e44faf3bb07a6dc428c6a64",
+      "label": "Candidate G01 Release ZIP (v1.1.5)"
+    },
+    {
+      "file": "Local_Voice_G01_Design_Foundation_v1.1.5.zip.sha256",
+      "sizeBytes": 111,
+      "sha256": "8d9465ccc89a4270b478d0533658a1b87f41e514d0f8a5653dcede5165682c8b",
+      "label": "Candidate Release v1.1.5 SHA-256 Sidecar"
+    },
+    {
+      "file": "G01_FINAL_CORRECTION_EXECUTION_REPORT_v1.1.5.md",
+      "sizeBytes": 3903,
+      "sha256": "68025a95771836334d9b9561f70fa454d3e4a827339edd1a0592356dba51869e",
+      "label": "Final Correction Execution Report (v1.1.5)"
+    },
+    {
+      "file": "G01_FINAL_CORRECTION_CHANGED_FILES_REGISTER_v1.1.5.json",
+      "sizeBytes": 11924,
+      "sha256": "0ce253545d02648946bd7a0a52889f9ec0dfe50fc53cc6783558f54fa76d2bd7",
+      "label": "Final Correction Changed Files Register (v1.1.5)"
+    },
+    {
+      "file": "G01_FINAL_CORRECTION_RAW_EVIDENCE_v1.1.5.zip",
+      "sizeBytes": 71993,
+      "sha256": "040c9d5ed33cc6de8342c6ddd04cc0bbf534cfffb26ea17254dc2e8b7f44eb73",
+      "label": "Final Correction Raw Evidence Archive (v1.1.5)"
+    },
+    {
+      "file": "G01_FINAL_CORRECTION_RAW_EVIDENCE_v1.1.5.zip.sha256",
+      "sizeBytes": 111,
+      "sha256": "820d6eca3fe1101decfc9077cb71a3b9268f7cd96a9c983c9d5690351b19b797",
+      "label": "Raw Evidence Archive v1.1.5 SHA-256 Sidecar"
+    },
+    {
+      "file": "Local_Voice_G01_Design_Foundation_v1.1.4.zip",
+      "sizeBytes": 670955,
+      "sha256": "26f519314b6eb60a3d5db1687cb38b6dd94ee668eb0cbfbb98a7ba50b389be2c",
+      "label": "Preserved Prior Candidate Release (v1.1.4, immutable)"
+    }
+  ]
+}

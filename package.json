@@ -1,0 +1,16 @@
+{
+  "name": "dedicated-g01-repository",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Checksum manifest viewer and local SHA-256 verifier for G01_NEW_REPOSITORY_SEED_BUNDLE_v1.0.0.zip.sha256",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "schemaVersion": "1.1.1",
+  "generatedAtUtc": "2026-12-21T02:44:50Z",
+  "status": "SUBMITTED",
+  "baselineStep02Zip": "G01_ACTIVE_WORKSPACE_STEP02_v1.0.0.zip",
+  "baselineStep02Sha256": "c269fa44fe6607b38f996c01ccca7b36a8785a206036ed7578fe9d7f8f98c000",
+  "candidateReleaseZip": "Local_Voice_G01_Design_Foundation_v1.1.4.zip",
+  "candidateReleaseSizeBytes": 670955,
+  "candidateReleaseSha256": "26f519314b6eb60a3d5db1687cb38b6dd94ee668eb0cbfbb98a7ba50b389be2c",
+  "totalChangedEntries": 34,
+  "step01ProtectedDocsPreserved": true,
+  "auditCrossDocumentsModified": false,
+  "finalizePackageModified": false,
+  "g01Approved": false,
+  "g02Authorized": false,
+  "changes": [
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/COMPLETION_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 04 / Step 05",
+      "beforeSizeBytes": 1705,
+      "beforeSha256": "1cc1f5f250bd8168689e2957d507b7ef0ab3472ac85c76097b2b3b63b108adbe",
+      "afterSizeBytes": 2797,
+      "afterSha256": "d4603a17057869b1991cf4d0cf09623476bf432297f236a491f9d93e6b9a7e77"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 5118,
+      "beforeSha256": "e5f8f5612f6398db5cf48573ae0de1919e2e97226eb601a8e92f54cf7db4568a",
+      "afterSizeBytes": 5130,
+      "afterSha256": "cb66cd988e04aa8197999369b6304aeb116444e3a60586a8cc15f9ff91993e1c"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/CR-P01-D03-TD02-001_v1.0.1.md",
+      "changeType": "ADDED",
+      "phase": "Step 05",
+      "beforeSizeBytes": null,
+      "beforeSha256": null,
+      "afterSizeBytes": 7298,
+      "afterSha256": "87eedf4a24f213c4fc406387a1b2715740608d74aadfed642e6b14e617df1a96"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_OWNER_DECISION_REGISTER.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 10429,
+      "beforeSha256": "7dffa8577c1b34c058e98dce071efe4a34073fb90e811adb15dbc68da6366a98",
+      "afterSizeBytes": 11801,
+      "afterSha256": "a0ce13aae588579ed8119668721d66a97c93bdb976752ae735cd2313d9bbc41c"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 6941,
+      "beforeSha256": "4cbdd2d637fdd558b09fc78b7f89011cf866d21c175f4116e5463abdfce9383b",
+      "afterSizeBytes": 8273,
+      "afterSha256": "81f46691eee787057fd34c819c8bd7c6de7054734db96ae0cc27ede5393df76a"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 19494,
+      "beforeSha256": "e06130da03ce28860725bf9b5b04214dba1309da504ea21c69a1ee19f9dcd8e2",
+      "afterSizeBytes": 25404,
+      "afterSha256": "54aa97fe5ed11e1c467af6a60cf4836a0ec903667db07259a96d7682eb90d451"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 2878,
+      "beforeSha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+      "afterSizeBytes": 2878,
+      "afterSha256": "3b6024fb397bb3b8eb09246336380f9bfd3dc25fb723a76b564f89066c24a15a"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/PACKAGE_MANIFEST.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 04 / Step 05",
+      "beforeSizeBytes": 71592,
+      "beforeSha256": "d821b5175ea65a33de778d1ccef3c2076a599f0baa713a043c23275e5f4eaac5",
+      "afterSizeBytes": 72619,
+      "afterSha256": "e75bf02f60b0db58e770d274ceabdf1c25c3ca97c3d74bd6d202782c5c0a60b5"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/SHA256SUMS",
+      "changeType": "MODIFIED",
+      "phase": "Step 04 / Step 05",
+      "beforeSizeBytes": 30811,
+      "beforeSha256": "26ee93a0cd7e680a9fcd5af7f18a44bc9c35f3834ba38eac364dbc9e6ece9f58",
+      "afterSizeBytes": 31049,
+      "afterSha256": "34241cb3f6ebf384cad1c08e5cc76b51c450103adcc99e8d7eeb81ecbe2f5c25"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 5118,
+      "beforeSha256": "e5f8f5612f6398db5cf48573ae0de1919e2e97226eb601a8e92f54cf7db4568a",
+      "afterSizeBytes": 5130,
+      "afterSha256": "cb66cd988e04aa8197999369b6304aeb116444e3a60586a8cc15f9ff91993e1c"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 04",
+      "beforeSizeBytes": 6941,
+      "beforeSha256": "4cbdd2d637fdd558b09fc78b7f89011cf866d21c175f4116e5463abdfce9383b",
+      "afterSizeBytes": 8273,
+      "afterSha256": "81f46691eee787057fd34c819c8bd7c6de7054734db96ae0cc27ede5393df76a"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 2878,
+      "beforeSha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+      "afterSizeBytes": 2878,
+      "afterSha256": "3b6024fb397bb3b8eb09246336380f9bfd3dc25fb723a76b564f89066c24a15a"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/GROUP_PACKAGING_STATUS.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 04 / Step 05",
+      "beforeSizeBytes": 627,
+      "beforeSha256": "0fba4099642b1d72811c9c028dc4862b357a67dd14989fc0afd52ec5e0d7ac0e",
+      "afterSizeBytes": 627,
+      "afterSha256": "7b040b451062f6cf33563d509a1e7e9c7f32cad2940e8116bb041935236dd23f"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/REMEDIATION_ISSUE_REGISTER.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 04 / Step 05",
+      "beforeSizeBytes": 71285,
+      "beforeSha256": "81ddd7d7ee8d5216325491cbd3ce43efa99bb46fe79cc3536bf76baed5e03bd6",
+      "afterSizeBytes": 70638,
+      "afterSha256": "442ee7b6bae1c395195e8e994b3ec38271da62093db4792735232c6740c9459b"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/STAGE_EXECUTION_LEDGER.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 04 / Step 05",
+      "beforeSizeBytes": 18753,
+      "beforeSha256": "2c5d5769709662b7827cb3c9acdb8b36048fd65266ec94e40f08ef7294523181",
+      "afterSizeBytes": 19005,
+      "afterSha256": "c60c114e6605cc5c885c02b0621c70c4b061a6b3de5214e09600a89c9acdec67"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/STAGE_STATUS.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 04 / Step 05",
+      "beforeSizeBytes": 14203,
+      "beforeSha256": "8bd29ee4e9a14847a93eeaeb1dc32feeb5af9331a6ce255b43d545bf77901547",
+      "afterSizeBytes": 14455,
+      "afterSha256": "ec72209640b7af1684f1b1cfc01e2f3aca1f68abb0c78910cedc4623b9838133"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/ALIBABA_REGION_FIXTURE_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 4324,
+      "beforeSha256": "1f581894aff0dad3a8eef25c197eb6cef52d38668e2fccc77ac3201cac363a37",
+      "afterSizeBytes": 4324,
+      "afterSha256": "2f2a0ecd92c5670100e7a2aae5399b3d675bca8cb0dd383e0ffc3fd5a1b1bb60"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/ALIBABA_REGION_MATRIX_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 2024,
+      "beforeSha256": "35086b5c623de4ecad46dff69f571a8a88acd9b82f29d81e131eecb7707c22e8",
+      "afterSizeBytes": 2024,
+      "afterSha256": "cff320579fd1b17930a9e75a396a960a628edb67cc5a7982a3d80c4871c24610"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/BENGALI_PHONETIC_TEST_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 21413,
+      "beforeSha256": "e13e4485e2bc8a02ab75f8fe07aac1970723e28664d2e2156931ab90a619819d",
+      "afterSizeBytes": 21413,
+      "afterSha256": "bbadde2f341a038c941df4936b069c109144e7b7a160ebcba26e541462935b68"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/BENGALI_UPSTREAM_DIFFERENTIAL_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 13921,
+      "beforeSha256": "2f96e7c23ce1de6c717a5ce6705d148ff0a68e34a68b21284d1f2d4a81cec7b0",
+      "afterSizeBytes": 13921,
+      "afterSha256": "b30bf69e9006f83842ff3d6c279a4a7887589a1ca963a5e4189f2a80071d3e71"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/BUNDLE_BUILD_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 13019,
+      "beforeSha256": "b1866afcd8fdd20418e022ddae719939cc01987fe2112ac41129619285955923",
+      "afterSizeBytes": 13204,
+      "afterSha256": "0d9b09d3328bec43c57d1cd7505743bead93b90bc12f593892cf4654ff3793cb"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/BUNDLE_GENERATOR_TEST_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 3791,
+      "beforeSha256": "9def72bb1c05934ffef76f222f8ba40e8b7330ba9f924ebd6e4329e95b0dbb4a",
+      "afterSizeBytes": 3791,
+      "afterSha256": "3ab055d07b1298a8052a08bf55c882f6b7c0769256d12eaa7b733ed581f0e852"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 3340,
+      "beforeSha256": "58c8a074660be919890d78d9fe6fbb04e28334c8d50552d6563695f6a2a8b295",
+      "afterSizeBytes": 3340,
+      "afterSha256": "ce604343baabd5203ce53cc3b05ed4f49394f178cca9ab1b99c3816f1adc22e9"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 02 / Step 05",
+      "beforeSizeBytes": 7546,
+      "beforeSha256": "62c640d09caa7505100ba1273832bf5c6c09335af1b3aa2147127c081ed39a73",
+      "afterSizeBytes": 7546,
+      "afterSha256": "7a6785e179001967efd6f4cdd72eb4a163ab9a1ca2237cc12311644951fd82e9"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_RESULTS.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 02 / Step 05",
+      "beforeSizeBytes": 32934,
+      "beforeSha256": "19508e30a70e40b5bbfeef0058fd8d01dc7aecfbb25d24805ad47645b534f252",
+      "afterSizeBytes": 32934,
+      "afterSha256": "a438015c3f898b7735b39e6313eea604bfed67a109711dea48a2df3f46091526"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/FINAL_QUALITY_AUDIT_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 4342,
+      "beforeSha256": "0612d124d5374638d01279a59ec65a3cad05690bd024eacda0b73af652845126",
+      "afterSizeBytes": 4342,
+      "afterSha256": "cc02dd67b4671801038eba40aef59c3744d8f83b6496eda91b0c1ee101e9b5e5"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/FINAL_TEST_EXECUTION_LOG.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 6795,
+      "beforeSha256": "897c894ca7266b1e8c91347b5a46d92b872a27f83fbd308661a409147676e38c",
+      "afterSizeBytes": 8156,
+      "afterSha256": "9bd5f2594e90d027d3363fee9456376935af1f5eadf048608352c48c87d30051"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/FINAL_TEST_RESULTS.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 2096,
+      "beforeSha256": "c4de07895be2e1901ec4a010766942c3f843951d4fdfbe402e57e1193a7b959e",
+      "afterSizeBytes": 2459,
+      "afterSha256": "e532545f21c643d391aff42d985a9d20b2f2a89fceb5287abb92e1301c83e9cd"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/G01_AMENDMENT_VALIDATION_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 6036,
+      "beforeSha256": "93ebbbd6a428577a000a31c1bb7b50648a04d3ee96196e48685426c59b9b6810",
+      "afterSizeBytes": 6036,
+      "afterSha256": "e73733f81c839d8646c8be3da1b0fd4a0fb19797bbaf2124703cd18fb852d483"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/G01_AMENDMENT_VALIDATION_RESULTS.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 8167,
+      "beforeSha256": "6ef94f094cf2f3a41f36f91635174e7c08e8983a93804bfdbe8aed7ca0870408",
+      "afterSizeBytes": 8167,
+      "afterSha256": "8514950fe41c8235dd66c2c7b10e3ce76f20b932614e73917fdae8fb09849208"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/P02_CONTRACT_FIXTURE_VALIDATION.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 14246,
+      "beforeSha256": "fdbe4e90a283fceb78954d0767d5000c6c26aae1aca30698516bbff39ab72ec3",
+      "afterSizeBytes": 14246,
+      "afterSha256": "1ab12908d0f800da9eff563609368f936e2b111f340a4380b96c3197368d2ca7"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/PROMPT_PACKAGE_VALIDATION_RESULTS.json",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 39238,
+      "beforeSha256": "bbe0fa2970327a7623a4ac405415db261ba22f20d03353031cc5471dfd29a7db",
+      "afterSizeBytes": 39315,
+      "afterSha256": "fa82ffa32ed726fc7baa0c41fb3d67a8263740da2975a804e4642a050322e16d"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/RUNTIME_POLICY_TEST_REPORT.md",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 3361,
+      "beforeSha256": "c1b1e27ebe895978aef9437e8666b3549f4e59ea86467b01ba4c97de58dcc8bf",
+      "afterSizeBytes": 3361,
+      "afterSha256": "de09aad03156163b1d1471fd9843ef92b3ccd5b4939d9bf2e62ddc7242cd7278"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/test_audit_cross_documents.py",
+      "changeType": "MODIFIED",
+      "phase": "Step 05",
+      "beforeSizeBytes": 30278,
+      "beforeSha256": "9b079438da2dbbbaaf4a56b17b06a5821e94caec1cc38c110ec78968267a43a6",
+      "afterSizeBytes": 30526,
+      "afterSha256": "2052c16321a350eaeaec932114fc9d36f7bdb8bb6df87ef5f561ef7cf4329b6a"
+    }
+  ]
+}

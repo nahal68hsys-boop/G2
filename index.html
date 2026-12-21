@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>G01 Seed Bundle Checksum Verifier</title>
+    <meta
+      name="description"
+      content="Displays the SHA-256 checksum manifest from dedicated-G01-Repository and verifies local bundle files in the browser."
+    />
+    <meta property="og:title" content="G01 Seed Bundle Checksum Verifier" />
+    <meta
+      property="og:description"
+      content="Displays the SHA-256 checksum manifest from dedicated-G01-Repository and verifies local bundle files in the browser."
+    />
+    <style>
+      :root {
+        --bg: #f6f7f9;
+        --surface: #ffffff;
+        --border: #d8dee6;
+        --text: #111827;
+        --muted: #4b5563;
+        --subtle: #6b7280;
+        --accent: #0f172a;
+        --accent-hover: #1e293b;
+        --notice-bg: #fffbeb;
+        --notice-border: #fcd34d;
+        --notice-text: #78350f;
+        --ok-bg: #ecfdf5;
+        --ok-border: #6ee7b7;
+        --ok-text: #065f46;
+        --err-bg: #fef2f2;
+        --err-border: #fca5a5;
+        --err-text: #991b1b;
+        --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--sans);
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .page {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
+
+      header {
+        margin-bottom: 24px;
+      }
+
+      .repo-label {
+        font-family: var(--mono);
+        font-size: 12px;
+        color: var(--subtle);
+        margin-bottom: 6px;
+      }
+
+      h1 {
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        margin: 0 0 8px;
+      }
+
+      .lead {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      .notice {
+        background: var(--notice-bg);
+        border: 1px solid var(--notice-border);
+        color: var(--notice-text);
+        border-radius: 8px;
+        padding: 14px 16px;
+        font-size: 14px;
+        margin-bottom: 20px;
+      }
+
+      .notice strong {
+        font-weight: 600;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 20px 22px;
+        margin-bottom: 20px;
+      }
+
+      .card h2 {
+        margin: 0 0 14px;
+        font-size: 16px;
+        font-weight: 600;
+      }
+
+      .field-grid {
+        display: grid;
+        gap: 14px;
+      }
+
+      .field-label {
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--subtle);
+        margin-bottom: 4px;
+      }
+
+      .mono-box {
+        font-family: var(--mono);
+        font-size: 13px;
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 10px 12px;
+        word-break: break-all;
+        color: var(--text);
+      }
+
+      .hash-row {
+        display: flex;
+        gap: 10px;
+        align-items: stretch;
+        flex-wrap: wrap;
+      }
+
+      .hash-row .mono-box {
+        flex: 1 1 320px;
+      }
+
+      .btn {
+        appearance: none;
+        border: 1px solid var(--accent);
+        background: var(--accent);
+        color: #ffffff;
+        border-radius: 6px;
+        padding: 9px 14px;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        white-space: nowrap;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .btn:hover {
+        background: var(--accent-hover);
+      }
+
+      .btn-secondary {
+        background: var(--surface);
+        color: var(--text);
+        border-color: var(--border);
+      }
+
+      .btn-secondary:hover {
+        background: var(--bg);
+      }
+
+      .actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 14px;
+      }
+
+      .dropzone {
+        border: 2px dashed var(--border);
+        border-radius: 8px;
+        padding: 28px 20px;
+        text-align: center;
+        background: var(--bg);
+        transition: border-color 0.15s ease, background 0.15s ease;
+        cursor: pointer;
+      }
+
+      .dropzone.dragover {
+        border-color: var(--accent);
+        background: #eef2f6;
+      }
+
+      .dropzone p {
+        margin: 0 0 12px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .dropzone small {
+        display: block;
+        margin-top: 10px;
+        color: var(--subtle);
+        font-size: 12px;
+      }
+
+      input[type="file"] {
+        display: none;
+      }
+
+      .result {
+        margin-top: 16px;
+        border-radius: 8px;
+        padding: 14px 16px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        font-size: 14px;
+      }
+
+      .result.match {
+        background: var(--ok-bg);
+        border-color: var(--ok-border);
+        color: var(--ok-text);
+      }
+
+      .result.mismatch {
+        background: var(--err-bg);
+        border-color: var(--err-border);
+        color: var(--err-text);
+      }
+
+      .result-title {
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+
+      .result .mono-box {
+        background: rgba(255, 255, 255, 0.78);
+        margin-top: 6px;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      .inline-code {
+        font-family: var(--mono);
+        font-size: 0.92em;
+      }
+
+      .meta-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        font-size: 13px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <div class="repo-label">nahal68hsys-boop/dedicated-G01-Repository</div>
+        <h1>G01 Seed Bundle Checksum Verifier</h1>
+        <p class="lead">
+          Inspect the repository SHA-256 manifest and verify a local copy of the seed bundle directly in your browser.
+        </p>
+      </header>
+
+      <div id="missing-bundle-notice" class="notice">
+        <strong>Bundle archive not in repository:</strong> The imported repository contains only
+        <span class="inline-code">G01_NEW_REPOSITORY_SEED_BUNDLE_v1.0.0.zip.sha256</span>. No application source code
+        or <span class="inline-code">.zip</span> archive was included in the import.
+      </div>
+
+      <section class="card" id="submission-card" aria-labelledby="submission-heading">
+        <h2 id="submission-heading">G01 v1.1.5 Candidate Release — Ready for Final Independent Review</h2>
+        <p class="lead" style="margin-bottom: 14px;">
+          Status: <strong>SUBMITTED — READY FOR FINAL INDEPENDENT REVIEW</strong> (not approved; G02 unauthorized). Exact runtime verified: Python 3.11.2, Node.js v22.24.0.
+        </p>
+        <div id="submission-list" class="field-grid">
+          <div class="mono-box">Loading deliverables…</div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="manifest-heading">
+        <h2 id="manifest-heading">Repository Checksum Manifest</h2>
+        <div class="field-grid">
+          <div>
+            <span class="field-label">Manifest File</span>
+            <div id="manifest-file" class="mono-box">Loading…</div>
+          </div>
+          <div>
+            <span class="field-label">Target Bundle Filename</span>
+            <div id="target-filename" class="mono-box">Loading…</div>
+          </div>
+          <div>
+            <span class="field-label">Expected SHA-256 Digest</span>
+            <div class="hash-row">
+              <div id="expected-hash" class="mono-box">Loading…</div>
+              <button id="copy-hash-btn" type="button" class="btn">Copy SHA-256</button>
+            </div>
+          </div>
+          <div>
+            <span class="field-label">Raw Manifest Entry</span>
+            <div id="raw-entry" class="mono-box">Loading…</div>
+          </div>
+        </div>
+        <div class="actions">
+          <a
+            id="download-manifest-link"
+            href="/G01_NEW_REPOSITORY_SEED_BUNDLE_v1.0.0.zip.sha256"
+            download="G01_NEW_REPOSITORY_SEED_BUNDLE_v1.0.0.zip.sha256"
+            class="btn btn-secondary"
+          >
+            Download .sha256 File
+          </a>
+          <button id="copy-raw-btn" type="button" class="btn btn-secondary">Copy Raw Line</button>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="verify-heading">
+        <h2 id="verify-heading">Verify Local File (Client-Side)</h2>
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Select or drop a file to verify">
+          <p>Drop <span class="inline-code" id="drop-filename">G01_NEW_REPOSITORY_SEED_BUNDLE_v1.0.0.zip</span> here, or choose a file from your device.</p>
+          <button id="choose-file-btn" type="button" class="btn">Choose File</button>
+          <input id="file-input" type="file" />
+          <small>Hashing runs locally via Web Crypto API. Files are never uploaded to a server.</small>
+        </div>
+
+        <div id="verify-result" class="result hidden" aria-live="polite">
+          <div id="result-title" class="result-title"></div>
+          <div class="meta-row">
+            <span id="result-filename"></span>
+            <span id="result-size"></span>
+          </div>
+          <div style="margin-top: 10px;">
+            <span class="field-label">Computed SHA-256</span>
+            <div id="computed-hash" class="mono-box"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const manifestFileEl = document.getElementById('manifest-file');
+      const targetFilenameEl = document.getElementById('target-filename');
+      const dropFilenameEl = document.getElementById('drop-filename');
+      const expectedHashEl = document.getElementById('expected-hash');
+      const rawEntryEl = document.getElementById('raw-entry');
+      const noticeEl = document.getElementById('missing-bundle-notice');
+      const copyHashBtn = document.getElementById('copy-hash-btn');
+      const copyRawBtn = document.getElementById('copy-raw-btn');
+      const dropzone = document.getElementById('dropzone');
+      const chooseFileBtn = document.getElementById('choose-file-btn');
+      const fileInput = document.getElementById('file-input');
+      const verifyResult = document.getElementById('verify-result');
+      const resultTitle = document.getElementById('result-title');
+      const resultFilename = document.getElementById('result-filename');
+      const resultSize = document.getElementById('result-size');
+      const computedHashEl = document.getElementById('computed-hash');
+
+      let expectedSha256 = null;
+      let rawManifestLine = '';
+
+      function formatBytes(bytes) {
+        if (bytes === 0) return '0 B';
+        const units = ['B', 'KB', 'MB', 'GB'];
+        const i = Math.min(Math.floor(Math.log(bytes) / Math.log(1024)), units.length - 1);
+        const value = bytes / Math.pow(1024, i);
+        return `${value.toFixed(i === 0 ? 0 : 2)} ${units[i]}`;
+      }
+
+      async function copyText(text, button, defaultLabel) {
+        if (!text) return;
+        try {
+          await navigator.clipboard.writeText(text);
+          button.textContent = 'Copied';
+          setTimeout(() => {
+            button.textContent = defaultLabel;
+          }, 1600);
+        } catch {
+          button.textContent = 'Copy failed';
+          setTimeout(() => {
+            button.textContent = defaultLabel;
+          }, 1600);
+        }
+      }
+
+      async function loadManifest() {
+        try {
+          const response = await fetch('/api/manifest');
+          if (!response.ok) {
+            throw new Error('Request failed');
+          }
+          const data = await response.json();
+          manifestFileEl.textContent = data.manifestFile || 'Unavailable';
+          targetFilenameEl.textContent = data.filename || 'Unable to parse filename';
+          dropFilenameEl.textContent = data.filename || 'G01_NEW_REPOSITORY_SEED_BUNDLE_v1.0.0.zip';
+          expectedHashEl.textContent = data.sha256 || 'Unable to parse SHA-256 digest';
+          rawEntryEl.textContent = data.raw || '';
+
+          expectedSha256 = data.sha256 || null;
+          rawManifestLine = data.raw || '';
+
+          if (data.bundlePresent) {
+            noticeEl.classList.add('hidden');
+          } else {
+            noticeEl.classList.remove('hidden');
+          }
+        } catch {
+          manifestFileEl.textContent = 'G01_NEW_REPOSITORY_SEED_BUNDLE_v1.0.0.zip.sha256';
+          targetFilenameEl.textContent = 'Error loading manifest';
+          expectedHashEl.textContent = 'Error loading manifest';
+          rawEntryEl.textContent = '';
+        }
+      }
+
+      function bufferToHex(buffer) {
+        const bytes = new Uint8Array(buffer);
+        let hex = '';
+        for (let i = 0; i < bytes.length; i += 1) {
+          hex += bytes[i].toString(16).padStart(2, '0');
+        }
+        return hex;
+      }
+
+      async function verifyFile(file) {
+        verifyResult.classList.remove('hidden', 'match', 'mismatch');
+        resultTitle.textContent = 'Computing SHA-256 digest…';
+        resultFilename.textContent = `File: ${file.name}`;
+        resultSize.textContent = `Size: ${formatBytes(file.size)}`;
+        computedHashEl.textContent = 'Working…';
+
+        try {
+          const arrayBuffer = await file.arrayBuffer();
+          const digest = await crypto.subtle.digest('SHA-256', arrayBuffer);
+          const hex = bufferToHex(digest);
+          computedHashEl.textContent = hex;
+
+          if (!expectedSha256) {
+            resultTitle.textContent = 'Computed SHA-256 (no expected digest loaded)';
+          } else if (hex === expectedSha256) {
+            verifyResult.classList.add('match');
+            resultTitle.textContent = 'SHA-256 Match — file integrity verified';
+          } else {
+            verifyResult.classList.add('mismatch');
+            resultTitle.textContent = 'SHA-256 Mismatch — file does not match manifest';
+          }
+        } catch {
+          verifyResult.classList.add('mismatch');
+          resultTitle.textContent = 'Unable to hash selected file';
+          computedHashEl.textContent = 'Web Crypto API error';
+        }
+      }
+
+      copyHashBtn.addEventListener('click', () => {
+        copyText(expectedSha256, copyHashBtn, 'Copy SHA-256');
+      });
+
+      copyRawBtn.addEventListener('click', () => {
+        copyText(rawManifestLine, copyRawBtn, 'Copy Raw Line');
+      });
+
+      chooseFileBtn.addEventListener('click', (event) => {
+        event.stopPropagation();
+        fileInput.click();
+      });
+
+      dropzone.addEventListener('click', () => {
+        fileInput.click();
+      });
+
+      dropzone.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          fileInput.click();
+        }
+      });
+
+      dropzone.addEventListener('dragover', (event) => {
+        event.preventDefault();
+        dropzone.classList.add('dragover');
+      });
+
+      dropzone.addEventListener('dragleave', () => {
+        dropzone.classList.remove('dragover');
+      });
+
+      dropzone.addEventListener('drop', (event) => {
+        event.preventDefault();
+        dropzone.classList.remove('dragover');
+        const file = event.dataTransfer?.files?.[0];
+        if (file) {
+          verifyFile(file);
+        }
+      });
+
+      fileInput.addEventListener('change', () => {
+        const file = fileInput.files?.[0];
+        if (file) {
+          verifyFile(file);
+        }
+        fileInput.value = '';
+      });
+
+      async function loadSubmission() {
+        const listEl = document.getElementById('submission-list');
+        try {
+          const res = await fetch('/api/submission');
+          if (!res.ok) {
+            listEl.textContent = 'No submission deliverables found.';
+            return;
+          }
+          const data = await res.json();
+          listEl.textContent = '';
+          (data.artifacts || []).forEach((item) => {
+            const row = document.createElement('div');
+            row.className = 'hash-row';
+            row.style.alignItems = 'center';
+
+            const info = document.createElement('div');
+            info.className = 'mono-box';
+            info.style.flex = '1 1 360px';
+
+            const title = document.createElement('div');
+            title.style.fontFamily = 'var(--sans)';
+            title.style.fontWeight = '600';
+            title.style.marginBottom = '2px';
+            title.textContent = `${item.label} (${formatBytes(item.sizeBytes)})`;
+
+            const name = document.createElement('div');
+            name.style.fontSize = '12px';
+            name.style.color = 'var(--muted)';
+            name.textContent = `${item.file} — SHA-256: ${item.sha256}`;
+
+            info.appendChild(title);
+            info.appendChild(name);
+
+            const link = document.createElement('a');
+            link.className = 'btn btn-secondary';
+            link.href = `/release/${encodeURIComponent(item.file)}`;
+            link.setAttribute('download', item.file);
+            link.textContent = 'Download';
+
+            row.appendChild(info);
+            row.appendChild(link);
+            listEl.appendChild(row);
+          });
+        } catch {
+          listEl.textContent = 'Unable to load submission deliverables.';
+        }
+      }
+
+      loadSubmission();
+      loadManifest();
+    </script>
+  </body>
+</html>
