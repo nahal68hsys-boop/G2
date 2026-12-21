@@ -1,0 +1,1059 @@
+{
+  "reportVersion": "1.0.0",
+  "project": "Universal AI Voice & Writing Assistant — Free Android Edition",
+  "group": "G03",
+  "generatedAtUtc": "2026-12-21T15:45:57.755Z",
+  "overallStatus": "PASS",
+  "preflightPolicy": "FAIL_CLOSED; no implementation or source edits until all required inputs have exact matching SHA-256, valid archives, and P10/P11/P02 references are identified.",
+  "mandatoryExecutionOrder": [
+    "P10",
+    "P11"
+  ],
+  "mandatoryGroupApprovalOrder": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09"
+  ],
+  "requiredApprovedPredecessorGroups": [
+    "G01",
+    "G02"
+  ],
+  "workspacePath": "/app/applet",
+  "runtimeEnvironment": {
+    "nodeVersion": "v22.24.0",
+    "platform": "linux-x64",
+    "androidSdkOrJdkAvailable": false,
+    "note": "Hosted in AI Studio Linux Node.js 22 runtime; no JDK/Gradle/Android SDK or physical ARM64 Android device present."
+  },
+  "summary": {
+    "requiredInputsPassed": 5,
+    "requiredInputsTotal": 5,
+    "kitFilesPassed": 12,
+    "kitFilesTotal": 12,
+    "prohibitedSourcesFound": 0
+  },
+  "requiredInputs": [
+    {
+      "id": "G01_APPROVED_ZIP",
+      "file": "Local_Voice_G01_Design_Foundation_v1.1.6.zip",
+      "version": "1.1.6",
+      "sourceLocation": "Approved_G01_G02_Source_ZIPs_export (1).zip :: Local_Voice_G01_Design_Foundation_v1.1.6.zip",
+      "supplyMode": "NESTED_ARCHIVE",
+      "expectedSizeBytes": 685562,
+      "actualSizeBytes": 685562,
+      "expectedSha256": "df507c3058a2e7551f92c58110cf756585329391177222d9dce18ca1bd9c7da5",
+      "actualSha256": "df507c3058a2e7551f92c58110cf756585329391177222d9dce18ca1bd9c7da5",
+      "sizeMatch": true,
+      "shaMatch": true,
+      "status": "PASS"
+    },
+    {
+      "id": "G02_APPROVED_ZIP",
+      "file": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip",
+      "version": "1.0.2",
+      "sourceLocation": "Approved_G01_G02_Source_ZIPs_export (1).zip :: Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip",
+      "supplyMode": "NESTED_ARCHIVE",
+      "expectedSizeBytes": 312588,
+      "actualSizeBytes": 312588,
+      "expectedSha256": "6aba7270ed7daa21f09682d56b1b89053dbe13d4c16e5ab25b8bcf7c8768d23a",
+      "actualSha256": "6aba7270ed7daa21f09682d56b1b89053dbe13d4c16e5ab25b8bcf7c8768d23a",
+      "sizeMatch": true,
+      "shaMatch": true,
+      "status": "PASS"
+    },
+    {
+      "id": "MASTER_ARCHITECTURE",
+      "file": "Canonical Master Architecture v3.1.0 (exact source file)",
+      "version": "3.1.0",
+      "sourceLocation": "Local_Voice_G03_Missing_Authority_Source_Files_v1.0.0.zip :: 01_ARCHITECTURE/Universal_AI_Voice_Writing_Assistant_Free_Android_Master_Architecture_v3.1.0.md",
+      "supplyMode": "NESTED_ARCHIVE",
+      "expectedSizeBytes": null,
+      "actualSizeBytes": 133080,
+      "expectedSha256": "96bf3b1386bc58fd74927279556d1689040378d9dc2dcc43e4aeee99c28ff648",
+      "actualSha256": "96bf3b1386bc58fd74927279556d1689040378d9dc2dcc43e4aeee99c28ff648",
+      "sizeMatch": true,
+      "shaMatch": true,
+      "status": "PASS"
+    },
+    {
+      "id": "PROMPT_PACKAGE",
+      "file": "Original 24-Prompt Package v2.2.0 ZIP",
+      "version": "2.2.0",
+      "sourceLocation": "Local_Voice_G03_Missing_Authority_Source_Files_v1.0.0.zip :: 02_PROMPT_PACKAGE/Local_Voice_24_Prompt_Quality_Assured_v2.2.0.zip",
+      "supplyMode": "NESTED_ARCHIVE",
+      "expectedSizeBytes": null,
+      "actualSizeBytes": 240411,
+      "expectedSha256": "3a9f0043779e15aebe7938d2027324bbb1d39c82ba128be09a0bbc0e4c045f7b",
+      "actualSha256": "3a9f0043779e15aebe7938d2027324bbb1d39c82ba128be09a0bbc0e4c045f7b",
+      "sizeMatch": true,
+      "shaMatch": true,
+      "status": "PASS"
+    },
+    {
+      "id": "MASTER_OPERATING_PROMPT",
+      "file": "Original Master Operating Prompt v2.0.3 (exact source file)",
+      "version": "2.0.3",
+      "sourceLocation": "Local_Voice_G03_Missing_Authority_Source_Files_v1.0.0.zip :: 03_MASTER_OPERATING_PROMPT/Local_Voice_Agent_Operating_Master_Prompt_v2.0.3.md",
+      "supplyMode": "NESTED_ARCHIVE",
+      "expectedSizeBytes": null,
+      "actualSizeBytes": 18509,
+      "expectedSha256": "846fd5f9dee1fc32b7b596c512a10f6571eaea7a7374abcf6139c30982e7377b",
+      "actualSha256": "846fd5f9dee1fc32b7b596c512a10f6571eaea7a7374abcf6139c30982e7377b",
+      "sizeMatch": true,
+      "shaMatch": true,
+      "status": "PASS"
+    }
+  ],
+  "exportArchive": {
+    "fileName": "Approved_G01_G02_Source_ZIPs_export (1).zip",
+    "present": true,
+    "sizeBytes": 906027,
+    "sha256": "6a6b693bf9c4c2f53bde77cddddd3d0c074452baec20b487da017ae8255795ba",
+    "validZip": true,
+    "badCrcCount": 0,
+    "duplicatePaths": [],
+    "exportReport": "Exact approved predecessor ZIP export\nG01: Local_Voice_G01_Design_Foundation_v1.1.6.zip\nSHA-256: df507c3058a2e7551f92c58110cf756585329391177222d9dce18ca1bd9c7da5\nG02: Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip\nSHA-256: 6aba7270ed7daa21f09682d56b1b89053dbe13d4c16e5ab25b8bcf7c8768d23a\nBoth files passed SHA-256 and ZIP CRC checks.\nThe G01 ZIP was extracted from the approved source container at release/Local_Voice_G01_Design_Foundation_v1.1.6.zip\n",
+    "innerFiles": [
+      {
+        "entryName": "APPROVED_ARCHIVES_EXPORT_REPORT.txt",
+        "sizeBytes": 462,
+        "sha256": "29aa4703f23c658c6d22e038854ac7611db9ba7bf2d0a2f92a8a9ca82d00cb53"
+      },
+      {
+        "entryName": "Local_Voice_G01_Design_Foundation_v1.1.6.zip",
+        "sizeBytes": 685562,
+        "sha256": "df507c3058a2e7551f92c58110cf756585329391177222d9dce18ca1bd9c7da5"
+      },
+      {
+        "entryName": "Local_Voice_G01_Design_Foundation_v1.1.6.zip.sha256",
+        "sizeBytes": 111,
+        "sha256": "3cb1b68deedf08602d952af529a338bd32d3dab7de6c72eb1e15b28bfa2ac580"
+      },
+      {
+        "entryName": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip",
+        "sizeBytes": 312588,
+        "sha256": "6aba7270ed7daa21f09682d56b1b89053dbe13d4c16e5ab25b8bcf7c8768d23a"
+      },
+      {
+        "entryName": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip.sha256",
+        "sizeBytes": 124,
+        "sha256": "21f095504d600f96186195aca0519b553da9a3e44c3e0227e5937bbc8e1c9892"
+      }
+    ]
+  },
+  "authorityArchive": {
+    "fileName": "Local_Voice_G03_Missing_Authority_Source_Files_v1.0.0.zip",
+    "present": true,
+    "sizeBytes": 4017959,
+    "sha256": "01370a2a40baac7930dbf9bc72a0a3af9491e7bb6adef5b3f1338060f3e8721c",
+    "validZip": true,
+    "badCrcCount": 0,
+    "duplicatePaths": [],
+    "internalSha256Sums": {
+      "present": true,
+      "verified": 9,
+      "mismatched": 0,
+      "missing": 0,
+      "total": 9,
+      "issues": []
+    },
+    "excludedProvenanceFiles": [
+      "99_SOURCE_PROVENANCE/G01_v1.0.5_Sequential_Finalization_Kit_v1.0.0.zip",
+      "99_SOURCE_PROVENANCE/G01_v1.1.2_Owner_Source_Input_Kit_v1.0.0.zip",
+      "99_SOURCE_PROVENANCE/Local_Voice_Agent_01_Launch_Package_v1.0.3.zip",
+      "99_SOURCE_PROVENANCE/Local_Voice_Agent_01_Required_Inputs_v1.0.1.zip"
+    ]
+  },
+  "archiveIntegrity": [
+    {
+      "id": "G01",
+      "file": "Local_Voice_G01_Design_Foundation_v1.1.6.zip",
+      "crcValid": true,
+      "badCrcCount": 0,
+      "entryCount": 254,
+      "fileCount": 254,
+      "duplicatePaths": [],
+      "internalSha256Sums": {
+        "present": true,
+        "verified": 253,
+        "mismatched": 0,
+        "missing": 0,
+        "total": 253,
+        "issues": []
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "G02",
+      "file": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip",
+      "crcValid": true,
+      "badCrcCount": 0,
+      "entryCount": 155,
+      "fileCount": 155,
+      "duplicatePaths": [],
+      "internalSha256Sums": {
+        "present": true,
+        "verified": 154,
+        "mismatched": 0,
+        "missing": 0,
+        "total": 154,
+        "issues": []
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "PROMPT_PACKAGE",
+      "file": "Local_Voice_24_Prompt_Quality_Assured_v2.2.0.zip",
+      "crcValid": true,
+      "badCrcCount": 0,
+      "entryCount": 60,
+      "fileCount": 60,
+      "duplicatePaths": [],
+      "internalSha256Sums": null,
+      "status": "PASS"
+    }
+  ],
+  "promptLocations": [
+    {
+      "prompt": "P10",
+      "module": "M03",
+      "title": "Native App Shell, Navigation, Design System & Onboarding",
+      "internalPath": "Local_Voice_24_Prompt_Quality_Assured_v2.2.0/prompts/P10_M03_Native_App_Shell_Navigation_Design_System_Onboarding.md",
+      "sizeBytes": 14034,
+      "sha256": "70d2e15e28a650329778bbadec02b740982f3c645456b71849b97bf9eeb44294",
+      "acceptanceCriteriaLocated": true,
+      "status": "PASS"
+    },
+    {
+      "prompt": "P11",
+      "module": "M04",
+      "title": "Local Data Layer, Encrypted Preferences & Security Primitives",
+      "internalPath": "Local_Voice_24_Prompt_Quality_Assured_v2.2.0/prompts/P11_M04_Local_Data_Layer_Encrypted_Preferences_Security_Primitives.md",
+      "sizeBytes": 14275,
+      "sha256": "0d2b92b6b2f1d8b46159f4273a4f986d6e16e5895e9cb634bd8050409674b812",
+      "acceptanceCriteriaLocated": true,
+      "status": "PASS"
+    }
+  ],
+  "kitVerification": [
+    {
+      "kitPath": "00_START_HERE/README_START_HERE_BN.md",
+      "fileName": "README_START_HERE_BN.md",
+      "present": true,
+      "sizeBytes": 3457,
+      "expectedSizeBytes": 3457,
+      "expectedSha256": "0d6cecce15aa4c68b8982c8c7298a57ab46b77cfa43c37129a13a9d982d343d2",
+      "actualSha256": "0d6cecce15aa4c68b8982c8c7298a57ab46b77cfa43c37129a13a9d982d343d2",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "01_AUTHORITY/G01_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md",
+      "fileName": "G01_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md",
+      "present": true,
+      "sizeBytes": 2992,
+      "expectedSizeBytes": 2992,
+      "expectedSha256": "eae3663434ea4bf816ae6f068abe1353086215aafcdabdbd5160e756a54c25aa",
+      "actualSha256": "eae3663434ea4bf816ae6f068abe1353086215aafcdabdbd5160e756a54c25aa",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "01_AUTHORITY/G02_APPROVED_BASELINE_REFERENCE.md",
+      "fileName": "G02_APPROVED_BASELINE_REFERENCE.md",
+      "present": true,
+      "sizeBytes": 1672,
+      "expectedSizeBytes": 1672,
+      "expectedSha256": "563c92e0c49b5e3ad6c6fc1de213f6851da1155ab46d1bb5c6e99cba1398fb8f",
+      "actualSha256": "563c92e0c49b5e3ad6c6fc1de213f6851da1155ab46d1bb5c6e99cba1398fb8f",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "01_AUTHORITY/G03_REQUIRED_INPUTS_MANIFEST_v1.0.0.json",
+      "fileName": "G03_REQUIRED_INPUTS_MANIFEST_v1.0.0.json",
+      "present": true,
+      "sizeBytes": 2856,
+      "expectedSizeBytes": 2856,
+      "expectedSha256": "f3ce1e48519212e3db873bed3771423f3d1d9d1a744a11757f3eaa6c02b1cbd4",
+      "actualSha256": "f3ce1e48519212e3db873bed3771423f3d1d9d1a744a11757f3eaa6c02b1cbd4",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "01_AUTHORITY/G03_WORK_ORDER_v1.0.0.md",
+      "fileName": "G03_WORK_ORDER_v1.0.0.md",
+      "present": true,
+      "sizeBytes": 13718,
+      "expectedSizeBytes": 13718,
+      "expectedSha256": "fcf03f3c5d26a8752782ee828a1767de224398d383221ab1d01a672802cc41bd",
+      "actualSha256": "fcf03f3c5d26a8752782ee828a1767de224398d383221ab1d01a672802cc41bd",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "02_AGENT_PROMPTS/G03_IMPLEMENTATION_LAUNCH_PROMPT_v1.0.0.md",
+      "fileName": "G03_IMPLEMENTATION_LAUNCH_PROMPT_v1.0.0.md",
+      "present": true,
+      "sizeBytes": 5124,
+      "expectedSizeBytes": 5124,
+      "expectedSha256": "add8377ff128d832dc858ed96112ea8f2a20690a78b9608124d263347d5ab984",
+      "actualSha256": "add8377ff128d832dc858ed96112ea8f2a20690a78b9608124d263347d5ab984",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "02_AGENT_PROMPTS/G03_PREFLIGHT_VERIFICATION_PROMPT_v1.0.0.md",
+      "fileName": "G03_PREFLIGHT_VERIFICATION_PROMPT_v1.0.0.md",
+      "present": true,
+      "sizeBytes": 4498,
+      "expectedSizeBytes": 4498,
+      "expectedSha256": "9b12c0fac034c725ea8508f3b2ee8245fdf17b9741921929bed244110e0c8ad2",
+      "actualSha256": "9b12c0fac034c725ea8508f3b2ee8245fdf17b9741921929bed244110e0c8ad2",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "03_TEMPLATES/G03_COMPLETION_REPORT_TEMPLATE.md",
+      "fileName": "G03_COMPLETION_REPORT_TEMPLATE.md",
+      "present": true,
+      "sizeBytes": 1374,
+      "expectedSizeBytes": 1374,
+      "expectedSha256": "1206e5a19c91b13de6d77e4c9ea81ee84743255c23a5ef736f1d685e57fd4fdd",
+      "actualSha256": "1206e5a19c91b13de6d77e4c9ea81ee84743255c23a5ef736f1d685e57fd4fdd",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "03_TEMPLATES/G03_FILE_CHANGE_REGISTER_TEMPLATE.md",
+      "fileName": "G03_FILE_CHANGE_REGISTER_TEMPLATE.md",
+      "present": true,
+      "sizeBytes": 669,
+      "expectedSizeBytes": 669,
+      "expectedSha256": "e4a03fbf871bbd190f096b7fdbefa97ddc4e26844b4d5d6de0b86fe0f5a80fff",
+      "actualSha256": "e4a03fbf871bbd190f096b7fdbefa97ddc4e26844b4d5d6de0b86fe0f5a80fff",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "03_TEMPLATES/G03_PREFLIGHT_REPORT_TEMPLATE.md",
+      "fileName": "G03_PREFLIGHT_REPORT_TEMPLATE.md",
+      "present": true,
+      "sizeBytes": 1932,
+      "expectedSizeBytes": 1932,
+      "expectedSha256": "da77278780f5a19b1d42fd76fbd620648b0519544b02aa98c587faa1a27ef526",
+      "actualSha256": "da77278780f5a19b1d42fd76fbd620648b0519544b02aa98c587faa1a27ef526",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "04_REFERENCE/G03_SCOPE_AND_HANDOFF_SUMMARY.md",
+      "fileName": "G03_SCOPE_AND_HANDOFF_SUMMARY.md",
+      "present": true,
+      "sizeBytes": 1073,
+      "expectedSizeBytes": 1073,
+      "expectedSha256": "e60792cf5e05591251078dfbe9875ef87b75b8d2f46b3bcce2e25fa20f9df940",
+      "actualSha256": "e60792cf5e05591251078dfbe9875ef87b75b8d2f46b3bcce2e25fa20f9df940",
+      "status": "PASS"
+    },
+    {
+      "kitPath": "04_REFERENCE/KIT_FILE_INVENTORY.json",
+      "fileName": "KIT_FILE_INVENTORY.json",
+      "present": true,
+      "sizeBytes": 2137,
+      "expectedSizeBytes": null,
+      "expectedSha256": "d64c224532397bc1cce7a063207d5083b8ace5c385cbd5e9ee6f30d9a6dfc931",
+      "actualSha256": "d64c224532397bc1cce7a063207d5083b8ace5c385cbd5e9ee6f30d9a6dfc931",
+      "status": "PASS"
+    }
+  ],
+  "rootInventory": [
+    {
+      "name": "Approved_G01_G02_Source_ZIPs_export (1).zip",
+      "sizeBytes": 906027,
+      "sha256": "6a6b693bf9c4c2f53bde77cddddd3d0c074452baec20b487da017ae8255795ba"
+    },
+    {
+      "name": "G01_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md",
+      "sizeBytes": 2992,
+      "sha256": "eae3663434ea4bf816ae6f068abe1353086215aafcdabdbd5160e756a54c25aa"
+    },
+    {
+      "name": "G02_APPROVED_BASELINE_REFERENCE.md",
+      "sizeBytes": 1672,
+      "sha256": "563c92e0c49b5e3ad6c6fc1de213f6851da1155ab46d1bb5c6e99cba1398fb8f"
+    },
+    {
+      "name": "G03_COMPLETION_REPORT_TEMPLATE.md",
+      "sizeBytes": 1374,
+      "sha256": "1206e5a19c91b13de6d77e4c9ea81ee84743255c23a5ef736f1d685e57fd4fdd"
+    },
+    {
+      "name": "G03_FILE_CHANGE_REGISTER_TEMPLATE.md",
+      "sizeBytes": 669,
+      "sha256": "e4a03fbf871bbd190f096b7fdbefa97ddc4e26844b4d5d6de0b86fe0f5a80fff"
+    },
+    {
+      "name": "G03_IMPLEMENTATION_LAUNCH_PROMPT_v1.0.0.md",
+      "sizeBytes": 5124,
+      "sha256": "add8377ff128d832dc858ed96112ea8f2a20690a78b9608124d263347d5ab984"
+    },
+    {
+      "name": "G03_PREFLIGHT_REPORT_TEMPLATE.md",
+      "sizeBytes": 1932,
+      "sha256": "da77278780f5a19b1d42fd76fbd620648b0519544b02aa98c587faa1a27ef526"
+    },
+    {
+      "name": "G03_PREFLIGHT_VERIFICATION_PROMPT_v1.0.0.md",
+      "sizeBytes": 4498,
+      "sha256": "9b12c0fac034c725ea8508f3b2ee8245fdf17b9741921929bed244110e0c8ad2"
+    },
+    {
+      "name": "G03_PREFLIGHT_VERIFICATION_REPORT.json",
+      "sizeBytes": 47458,
+      "sha256": "cc0c44aa790480c3992112f3538d73b7595db689debe40379c71bc0fc9717afa"
+    },
+    {
+      "name": "G03_PREFLIGHT_VERIFICATION_REPORT.md",
+      "sizeBytes": 11277,
+      "sha256": "e240f2a9cbf28d0fea7f5000c49d2afd7ba1a4057250abf9220983cae80644c2"
+    },
+    {
+      "name": "G03_REQUIRED_INPUTS_MANIFEST_v1.0.0.json",
+      "sizeBytes": 2856,
+      "sha256": "f3ce1e48519212e3db873bed3771423f3d1d9d1a744a11757f3eaa6c02b1cbd4"
+    },
+    {
+      "name": "G03_SCOPE_AND_HANDOFF_SUMMARY.md",
+      "sizeBytes": 1073,
+      "sha256": "e60792cf5e05591251078dfbe9875ef87b75b8d2f46b3bcce2e25fa20f9df940"
+    },
+    {
+      "name": "G03_WORK_ORDER_v1.0.0.md",
+      "sizeBytes": 13718,
+      "sha256": "fcf03f3c5d26a8752782ee828a1767de224398d383221ab1d01a672802cc41bd"
+    },
+    {
+      "name": "KIT_FILE_INVENTORY.json",
+      "sizeBytes": 2137,
+      "sha256": "d64c224532397bc1cce7a063207d5083b8ace5c385cbd5e9ee6f30d9a6dfc931"
+    },
+    {
+      "name": "Local_Voice_G03_Missing_Authority_Source_Files_v1.0.0.zip",
+      "sizeBytes": 4017959,
+      "sha256": "01370a2a40baac7930dbf9bc72a0a3af9491e7bb6adef5b3f1338060f3e8721c"
+    },
+    {
+      "name": "README_START_HERE_BN.md",
+      "sizeBytes": 3457,
+      "sha256": "0d6cecce15aa4c68b8982c8c7298a57ab46b77cfa43c37129a13a9d982d343d2"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sizeBytes": 1372,
+      "sha256": "eefb2182c4d0619af485dcd895877d9995c01df8093c2fefc4589363b5c76d13"
+    },
+    {
+      "name": "bun.lock",
+      "sizeBytes": 14050,
+      "sha256": "b4bcbfde36658ca7701000cbfee54ad7a2293e0a1cf7ba664b2ae6f5f92c4acd"
+    },
+    {
+      "name": "metadata.json",
+      "sizeBytes": 266,
+      "sha256": "876421c537e25cb343f2cff57348ee303f932f2b8d4c06dbc3591e728027daec"
+    },
+    {
+      "name": "package.json",
+      "sizeBytes": 500,
+      "sha256": "3839a8af3070c7def9fad78a160d3a89ea7b01a58379b8452f1b434c8c38f4e0"
+    },
+    {
+      "name": "server.js",
+      "sizeBytes": 39194,
+      "sha256": "5c7cced2054d292322abd480f835474eac49c02bb2068af24490d88af06232d4"
+    }
+  ],
+  "g01Baseline": {
+    "moduleMap": [
+      {
+        "module": "Root build templates & gradle/libs.versions.toml",
+        "ownerPrompt": "P08 (assembled by P23)",
+        "moduleIds": "M01",
+        "pathPrefix": "templates/root/, core/contracts/, core/dispatchers/"
+      },
+      {
+        "module": "feature/shell (App Shell, Onboarding, Compose Theme)",
+        "ownerPrompt": "P10",
+        "moduleIds": "M03",
+        "pathPrefix": "feature/shell/src/main/"
+      },
+      {
+        "module": "core/security-data (Generic DataStore, Keystore, Redaction)",
+        "ownerPrompt": "P11",
+        "moduleIds": "M04",
+        "pathPrefix": "core/security-data/src/main/"
+      },
+      {
+        "module": "feature/ime (Keyboard InputMethodService, Phonetic, InputConnection)",
+        "ownerPrompt": "P12",
+        "moduleIds": "M05, M12",
+        "pathPrefix": "feature/ime/src/main/"
+      },
+      {
+        "module": "core/audio-hardware (AudioRecord, FGS Mic, Capability Manager)",
+        "ownerPrompt": "P13",
+        "moduleIds": "M06, M07",
+        "pathPrefix": "core/audio-hardware/src/main/"
+      },
+      {
+        "module": "backend/model-registry (Catalogue Publisher, Storage/CDN IaC)",
+        "ownerPrompt": "P14",
+        "moduleIds": "M08",
+        "pathPrefix": "backend/model-registry/"
+      },
+      {
+        "module": "core/model-downloader (Catalogue Verifier, UIDT/WorkManager, Atomic Install)",
+        "ownerPrompt": "P14",
+        "moduleIds": "M09",
+        "pathPrefix": "core/model-downloader/src/main/"
+      },
+      {
+        "module": "core/speech-whisper (JNI whisper.cpp, Speech Pipeline)",
+        "ownerPrompt": "P15",
+        "moduleIds": "M10, M11",
+        "pathPrefix": "core/speech-whisper/src/main/"
+      },
+      {
+        "module": "core/llm-local (JNI llama.cpp, 3 Slots, 1-Resident Lifecycle)",
+        "ownerPrompt": "P16",
+        "moduleIds": "M13",
+        "pathPrefix": "core/llm-local/src/main/"
+      },
+      {
+        "module": "core/llm-byok (BYOK Cloud HTTPS & LAN Ollama Adapters)",
+        "ownerPrompt": "P17",
+        "moduleIds": "M14",
+        "pathPrefix": "core/llm-byok/src/main/"
+      },
+      {
+        "module": "feature/writing-modes (14 Built-in Modes, Safe Orchestrator)",
+        "ownerPrompt": "P18",
+        "moduleIds": "M15",
+        "pathPrefix": "feature/writing-modes/src/main/"
+      },
+      {
+        "module": "feature/personalization (Mode Studio, Dictionary, Protected Tokens, Snippets)",
+        "ownerPrompt": "P19",
+        "moduleIds": "M16",
+        "pathPrefix": "feature/personalization/src/main/"
+      },
+      {
+        "module": "feature/privacy-history (History, Search, Share Target, Settings, Privacy Dashboard)",
+        "ownerPrompt": "P20",
+        "moduleIds": "M17",
+        "pathPrefix": "feature/privacy-history/src/main/"
+      },
+      {
+        "module": "Validation-only feasibility harness",
+        "ownerPrompt": "P09",
+        "moduleIds": "M02",
+        "pathPrefix": "validation/m02-feasibility/ *(zero production paths)*"
+      },
+      {
+        "module": "Validation-only cross-package QA suite",
+        "ownerPrompt": "P21",
+        "moduleIds": "M18",
+        "pathPrefix": "validation/m18-qa/ *(zero production paths)*"
+      },
+      {
+        "module": "Release engineering, CI/SBOM & Play checklists",
+        "ownerPrompt": "P22",
+        "moduleIds": "M19",
+        "pathPrefix": "release/ *(zero app Kotlin source ownership)*"
+      }
+    ],
+    "g03OwnedModules": [
+      {
+        "module": "feature/shell (App Shell, Onboarding, Compose Theme)",
+        "ownerPrompt": "P10",
+        "moduleIds": "M03",
+        "pathPrefix": "feature/shell/src/main/"
+      },
+      {
+        "module": "core/security-data (Generic DataStore, Keystore, Redaction)",
+        "ownerPrompt": "P11",
+        "moduleIds": "M04",
+        "pathPrefix": "core/security-data/src/main/"
+      }
+    ],
+    "dependencyGraphText": "# P02 — Acyclic Module & Package Dependency Graph (DAG)\n\nCycles are **strictly prohibited** across both Gradle modules (`M01–M19`) and Agent delivery groups (`G01–G09`).\n\n## 1. Gradle Module Dependency Edges (Strictly Acyclic)\n- `core/contracts` (`M01`) -> *(no internal project dependencies)*\n- `core/security-data` (`M04`) -> `core/contracts`\n- `core/audio-hardware` (`M06+M07`) -> `core/contracts`\n- `core/model-downloader` (`M09`) -> `core/contracts`, `core/audio-hardware` (for `CTR-03` capability checks)\n- `core/speech-whisper` (`M10+M11`) -> `core/contracts`, `core/audio-hardware`, `core/model-downloader`\n- `core/llm-local` (`M13`) -> `core/contracts`, `core/security-data`, `core/model-downloader`\n- `core/llm-byok` (`M14`) -> `core/contracts`, `core/security-data`\n- `feature/writing-modes` (`M15`) -> `core/contracts`, `core/llm-local`, `core/llm-byok`\n- `feature/personalization` (`M16`) -> `core/contracts`, `core/security-data`, `feature/writing-modes`\n- `feature/privacy-history` (`M17`) -> `core/contracts`, `core/security-data`\n- `feature/ime` (`M05+M12`) -> `core/contracts`, `core/security-data` (dispatches `CTR-01` & receives `CTR-08` via app-level mediator)\n- `feature/shell` (`M03`) + `:app` wiring -> integrates `feature/*` routes cleanly via `core/contracts`.\n\n## 2. Explicit Anti-Cycle Prohibitions\n- `P09` (`M02`) **MUST NOT** depend on `P14` (`M08/M09`) service; `P09` tests against `P08` local deterministic fixtures.\n- `P21` (`M18`) **MUST NOT** depend on `P22` (`M19`).\n- `core/security-data` (`P11`) **MUST NOT** import any `feature/*` schema (`History`, `CustomMode`, `Dictionary`).\n",
+    "contracts": [
+      {
+        "id": "CTR-01",
+        "version": "1.0.0",
+        "producer": "P12 (M05)",
+        "consumers": "P13 (M06)",
+        "schemaPath": "docs/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+        "expectedSha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+        "actualSha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+        "hashMatch": true,
+        "purpose": "User-initiated voice action dispatched from IME toolbar (`START/STOP/CONTINUE/CANCEL`)."
+      },
+      {
+        "id": "CTR-02",
+        "version": "1.0.0",
+        "producer": "P13 (M06)",
+        "consumers": "P15 (M11)",
+        "schemaPath": "docs/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+        "expectedSha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+        "actualSha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+        "hashMatch": true,
+        "purpose": "Bounded 16 kHz mono PCM segment (`<= 300,000 ms`) handoff from M06 to M11."
+      },
+      {
+        "id": "CTR-03",
+        "version": "1.0.0",
+        "producer": "P13 (M07)",
+        "consumers": "P14 (M09), P15 (M10), P16 (M13)",
+        "schemaPath": "docs/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+        "expectedSha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+        "actualSha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+        "hashMatch": true,
+        "purpose": "Real hardware signals (`CPU/ABI/RAM/storage/thermal`, never resolution) gating pack eligibility."
+      },
+      {
+        "id": "CTR-04",
+        "version": "1.1.0",
+        "producer": "P14 (M08)",
+        "consumers": "P14 (M09)",
+        "schemaPath": "docs/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+        "expectedSha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+        "actualSha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+        "hashMatch": true,
+        "purpose": "JWS-style Ed25519 envelope authenticating `protectedHeader` + JCS `ModelCataloguePayload`."
+      },
+      {
+        "id": "CTR-05",
+        "version": "1.0.0",
+        "producer": "P15 (M11)",
+        "consumers": "P18 (M15), P12 (M12)",
+        "schemaPath": "docs/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+        "expectedSha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+        "actualSha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+        "hashMatch": true,
+        "purpose": "Interim (`isFinal=false`) & reconciled final speech transcript emitted by M11."
+      },
+      {
+        "id": "CTR-06",
+        "version": "1.0.0",
+        "producer": "P18 (M15)",
+        "consumers": "P16 (M13), P17 (M14)",
+        "schemaPath": "docs/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+        "expectedSha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+        "actualSha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+        "hashMatch": true,
+        "purpose": "Provider-neutral AI writing request emitted strictly when `AI == ON`."
+      },
+      {
+        "id": "CTR-07",
+        "version": "1.0.0",
+        "producer": "P16 (M13), P17 (M14)",
+        "consumers": "P18 (M15)",
+        "schemaPath": "docs/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+        "expectedSha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+        "actualSha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+        "hashMatch": true,
+        "purpose": "Provider-neutral transformation result or structured error (`AUTH_ERROR`, `RATE_LIMITED`, etc.)."
+      },
+      {
+        "id": "CTR-08",
+        "version": "1.0.0",
+        "producer": "P18 (M15), P15 (M11)",
+        "consumers": "P12 (M12)",
+        "schemaPath": "docs/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+        "expectedSha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+        "actualSha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+        "hashMatch": true,
+        "purpose": "Safe `Preview -> Apply / Cancel -> Undo` payload bound to `editorContextId` & SHA-256 selection hash."
+      },
+      {
+        "id": "CTR-09",
+        "version": "1.0.0",
+        "producer": "P19 (M16)",
+        "consumers": "P18 (M15)",
+        "schemaPath": "docs/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+        "expectedSha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+        "actualSha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+        "hashMatch": true,
+        "purpose": "Schema-bounded text-only custom mode definition for AI Mode Studio import/export."
+      },
+      {
+        "id": "CTR-10",
+        "version": "1.0.0",
+        "producer": "P11/P13/P14/P16/P17/P20",
+        "consumers": "P20 (M17), P10 (M03)",
+        "schemaPath": "docs/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+        "expectedSha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+        "actualSha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+        "hashMatch": true,
+        "purpose": "Live non-secret runtime audit snapshot rendered by the Privacy Dashboard."
+      }
+    ],
+    "keyFiles": [
+      {
+        "path": "Local_Voice_G01_Design_Foundation_v1.1.6/PACKAGE_MANIFEST.json",
+        "sizeBytes": 74277,
+        "sha256": "5020ecffdad44d09b2ef53bb62b4c88940a5aa10f53b27b30cc2230092d2c6e7"
+      },
+      {
+        "path": "Local_Voice_G01_Design_Foundation_v1.1.6/SHA256SUMS",
+        "sizeBytes": 31957,
+        "sha256": "d0fcb3671445bc9d76a69f47c1cfeabb02a84028a57b0367d958f6eb3d5e8f4d"
+      },
+      {
+        "path": "Local_Voice_G01_Design_Foundation_v1.1.6/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_OWNER_DECISION_REGISTER.md",
+        "sizeBytes": 11801,
+        "sha256": "a0ce13aae588579ed8119668721d66a97c93bdb976752ae735cd2313d9bbc41c"
+      },
+      {
+        "path": "Local_Voice_G01_Design_Foundation_v1.1.6/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_GRADLE_PROJECT_MAP.md",
+        "sizeBytes": 2400,
+        "sha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1"
+      },
+      {
+        "path": "Local_Voice_G01_Design_Foundation_v1.1.6/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DEPENDENCY_GRAPH.md",
+        "sizeBytes": 1624,
+        "sha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d"
+      },
+      {
+        "path": "Local_Voice_G01_Design_Foundation_v1.1.6/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+        "sizeBytes": 7209,
+        "sha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d"
+      }
+    ],
+    "sharedRootOwnerNote": "P08 (M01) exclusively owns templates/root/, core/contracts/, and core/dispatchers/. P23 (G09) assembles final root settings.gradle.kts via // @@P23_MODULE_INCLUDES@@."
+  },
+  "g02Baseline": {
+    "versions": {
+      "agp": "9.4.0",
+      "kotlin": "2.5.0",
+      "compileSdk": "36",
+      "targetSdk": "36",
+      "minSdk": "26",
+      "buildTools": "36.0.0",
+      "ndk": "28.2.13676358",
+      "gradle": "9.6.0",
+      "jdk": "17",
+      "composeBom": "2026.12.00",
+      "room": "2.8.1",
+      "datastore": "1.2.0",
+      "workManager": "2.10.2",
+      "okhttp": "5.3.2",
+      "tinkJava": "1.24.0",
+      "kotlinxCoroutines": "1.11.0",
+      "kotlinxSerializationJson": "1.13.0",
+      "androidxCoreKtx": "1.18.0",
+      "androidxAnnotation": "1.9.1",
+      "junit4": "4.13.2"
+    },
+    "wrapperDistributionUrl": "https://services.gradle.org/distributions/gradle-9.6.0-bin.zip",
+    "integrationSpec": "# P08 Integration Root Specification (For P23 Exclusive Root Assembly)\n**Owner:** `P08` (`M01`) | **Consumer:** `P23` (`G09`)\n1. P23 copies `production/templates/root/` files (stripping `.template` suffixes) into the final repository root.\n2. P23 replaces `// @@P23_MODULE_INCLUDES@@` in `settings.gradle.kts` strictly from validated module manifests (`P10`–`P20`).\n3. No Group other than `P08` supplies root `settings.gradle.kts`, root `build.gradle.kts`, `gradle/libs.versions.toml`, Gradle wrapper, or `build-logic/`.\n4. Under AGP `9.4.0` built-in Kotlin (`CR-P01-D03-TD02-001 v1.0.1`), Compose modules apply `com.android.library`/`com.android.application` + `org.jetbrains.kotlin.plugin.compose` (`2.5.0`); zero modules may apply `org.jetbrains.kotlin.android` / `kotlin-android` or set `android.builtInKotlin=false`.\n5. No dynamic dependency versions (`+`, `latest.release`, `-SNAPSHOT`) permitted.\n",
+    "ownershipMap": {
+      "schemaVersion": "1.0.0",
+      "promptId": "P08",
+      "moduleId": "M01",
+      "sourceAuthority": "Local_Voice_G01_Design_Foundation_v1.1.6.zip :: docs/P02/P02_GRADLE_PROJECT_MAP.md",
+      "ownedProductionPaths": [
+        "templates/root/",
+        "core/contracts/",
+        "core/dispatchers/"
+      ],
+      "unownedPlaceholderModulesCreated": []
+    },
+    "rootTemplateManifest": {
+      "schemaVersion": "1.0.0",
+      "ownerPrompt": "P08",
+      "ownerModule": "M01",
+      "assembledBy": "P23",
+      "templateBaseDir": "P08_IMPLEMENTATION/production/templates/root",
+      "rootMappings": [
+        {
+          "template": "settings.gradle.kts.template",
+          "target": "settings.gradle.kts"
+        },
+        {
+          "template": "build.gradle.kts.template",
+          "target": "build.gradle.kts"
+        },
+        {
+          "template": "gradle.properties.template",
+          "target": "gradle.properties"
+        },
+        {
+          "template": "gradle/libs.versions.toml",
+          "target": "gradle/libs.versions.toml"
+        },
+        {
+          "template": "gradle/wrapper/gradle-wrapper.properties",
+          "target": "gradle/wrapper/gradle-wrapper.properties"
+        },
+        {
+          "template": "gradle/wrapper/gradle-wrapper.jar",
+          "target": "gradle/wrapper/gradle-wrapper.jar"
+        },
+        {
+          "template": "gradlew",
+          "target": "gradlew"
+        },
+        {
+          "template": "gradlew.bat",
+          "target": "gradlew.bat"
+        },
+        {
+          "template": "config/repository-policy.gradle.kts",
+          "target": "config/repository-policy.gradle.kts"
+        },
+        {
+          "template": "config/dependency-rules.json",
+          "target": "config/dependency-rules.json"
+        },
+        {
+          "template": "config/lint-baseline-policy.xml",
+          "target": "config/lint-baseline-policy.xml"
+        },
+        {
+          "template": "config/backup_rules.xml",
+          "target": "app/src/main/res/xml/backup_rules.xml"
+        },
+        {
+          "template": "config/data_extraction_rules.xml",
+          "target": "app/src/main/res/xml/data_extraction_rules.xml"
+        },
+        {
+          "template": ".github/workflows/ci-baseline.yml",
+          "target": ".github/workflows/ci-baseline.yml"
+        },
+        {
+          "template": "build-logic/",
+          "target": "build-logic/"
+        }
+      ],
+      "placeholderToken": "// @@P23_MODULE_INCLUDES@@"
+    },
+    "templateFiles": [
+      {
+        "path": ".github/workflows/ci-baseline.yml",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/.github/workflows/ci-baseline.yml",
+        "sizeBytes": 674,
+        "sha256": "caa38dbefdb31d5383f09352bbfcd780a0f1d11f1dc24a8cb8a0e6cbabc3410e"
+      },
+      {
+        "path": "build-logic/build.gradle.kts",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/build-logic/build.gradle.kts",
+        "sizeBytes": 626,
+        "sha256": "cee4b29440f8b59304d05895818677d69d3a3168a8d79bf85449dcf7c17f042e"
+      },
+      {
+        "path": "build-logic/settings.gradle.kts",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/build-logic/settings.gradle.kts",
+        "sizeBytes": 223,
+        "sha256": "c0e7974624597d56c88cc7aec7c83c382349e86a2132e135f853992b17db5d9d"
+      },
+      {
+        "path": "build-logic/src/main/kotlin/LocalVoiceFoundationPlugin.kt",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/build-logic/src/main/kotlin/LocalVoiceFoundationPlugin.kt",
+        "sizeBytes": 241,
+        "sha256": "71789df2d2680b2abfeef60f3873dba1da18bf5a6a71549d525e4775d7488b36"
+      },
+      {
+        "path": "build-logic/src/main/kotlin/LocalVoiceVersionPolicyPlugin.kt",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/build-logic/src/main/kotlin/LocalVoiceVersionPolicyPlugin.kt",
+        "sizeBytes": 714,
+        "sha256": "38509a0720e11713b3eb03c58c043e02e82592ccd19a94cb7f7ab944a87fca89"
+      },
+      {
+        "path": "build.gradle.kts.template",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/build.gradle.kts.template",
+        "sizeBytes": 779,
+        "sha256": "6002e3e6c7ed09ea71dc44be004cbf0cb920e2d6d796131f79c2f5bd5d72fdf7"
+      },
+      {
+        "path": "config/backup_rules.xml",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/config/backup_rules.xml",
+        "sizeBytes": 293,
+        "sha256": "2c5c697984f4c52b526337ab61113f5843e0bfc6af4722374916ffe6da38dd9a"
+      },
+      {
+        "path": "config/data_extraction_rules.xml",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/config/data_extraction_rules.xml",
+        "sizeBytes": 630,
+        "sha256": "eda9dddce1e895de1efd716fe75e244187bf8f91a3bb7444c6ea1731e51c74a8"
+      },
+      {
+        "path": "config/dependency-rules.json",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/config/dependency-rules.json",
+        "sizeBytes": 481,
+        "sha256": "b5a60116f26278c743a2cf27df765faf500ca5140c4ecf206bcf8ddf5f05bd67"
+      },
+      {
+        "path": "config/lint-baseline-policy.xml",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/config/lint-baseline-policy.xml",
+        "sizeBytes": 332,
+        "sha256": "2fe09bc0a6fa58bcc20513d635b68cfee53e79193c6d5b0c9a4fab4bd511dadf"
+      },
+      {
+        "path": "config/repository-policy.gradle.kts",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/config/repository-policy.gradle.kts",
+        "sizeBytes": 499,
+        "sha256": "f8b6b3bf9da936de473eea3e5e39148d287b755466da6db6f11a1bf31b755e89"
+      },
+      {
+        "path": "gradle.properties.template",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/gradle.properties.template",
+        "sizeBytes": 224,
+        "sha256": "2ed3924a722740c3cd4c8eadcbe7e9ee0a4dd4e17e9389a6e51f6d2d806f532a"
+      },
+      {
+        "path": "gradle/libs.versions.toml",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/gradle/libs.versions.toml",
+        "sizeBytes": 2523,
+        "sha256": "9855f4b1ebb997da94bf0146344b8730eea21ae4c114b8d2754e1ce81e4aa48f"
+      },
+      {
+        "path": "gradle/wrapper/gradle-wrapper.jar",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/gradle/wrapper/gradle-wrapper.jar",
+        "sizeBytes": 48462,
+        "sha256": "497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7"
+      },
+      {
+        "path": "gradle/wrapper/gradle-wrapper.properties",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/gradle/wrapper/gradle-wrapper.properties",
+        "sizeBytes": 281,
+        "sha256": "e74d4f107d2feab989b9a041a02e2d2b85567ff48415c9c7add5ecc19abd19f9"
+      },
+      {
+        "path": "gradlew",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/gradlew",
+        "sizeBytes": 8656,
+        "sha256": "a5a5c199ba02189ae8c46a334223371a20599d9c298ef65e7540ede4a3f72d59"
+      },
+      {
+        "path": "gradlew.bat",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/gradlew.bat",
+        "sizeBytes": 2848,
+        "sha256": "d539676c48b596afda64c963ec8f7ee56c7b3fe7e3b81d1dbe2d1a1e3dd9e9f8"
+      },
+      {
+        "path": "settings.gradle.kts.template",
+        "fullPath": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2/P08_IMPLEMENTATION/production/templates/root/settings.gradle.kts.template",
+        "sizeBytes": 845,
+        "sha256": "faaf1aca2e6e1ea8d200dedb482dda7177c839ee8ceb328df74f1a9ba556d841"
+      }
+    ],
+    "acceptanceItems": [
+      {
+        "id": "AC-01",
+        "criterion": "Authoritative source versions/hashes exact (Arch 3.1.0, Master 2.0.3, Prompt Pkg 2.2.0, G01 WO 1.0.3, Req Inputs 1.0.1)",
+        "status": "PASS"
+      },
+      {
+        "id": "AC-02",
+        "criterion": "Exact G01 v1.1.6 predecessor (685,562 B, SHA-256 df507c30..., CRC, 253/253 SHA256SUMS) verified",
+        "status": "PASS"
+      },
+      {
+        "id": "AC-03",
+        "criterion": "Sequential scope strictly P08 -> P09 in ONE G02 Group ZIP; 24 prompts / 19 modules / 9 groups preserved",
+        "status": "PASS"
+      },
+      {
+        "id": "AC-04",
+        "criterion": "Zero parallel-era architecture, G10, IFC-* registry, or G03-G09 modules",
+        "status": "PASS"
+      },
+      {
+        "id": "AC-05",
+        "criterion": "P08 exact P02 ownership (templates/root/, core/contracts/, core/dispatchers/), 43 production files, zero placeholder modules",
+        "status": "PASS"
+      },
+      {
+        "id": "AC-06",
+        "criterion": "P08 RFC 8785 canonicalization (binary64 numbers, full 26-row Appendix B, strict UTF-16 surrogate validation)",
+        "status": "PASS",
+        "evidence": "26/26 official RFC 8785 Appendix B rows PASS (24 finite bit-exact + 2 non-finite rejected); unpaired surrogates rejected in keys/values across all entry points; 15,640/15,640 V8 JSON.stringify diff-fuzz match (v1.0.1)"
+      },
+      {
+        "id": "AC-07",
+        "criterion": "P08 JUnit 4 unit tests (CTR-01..CTR-10, 10 schema SHA-256s, G01 fixtures, RFC 8785, dispatchers & Mutex guard)",
+        "status": "PASS",
+        "evidence": "19/19 PASS (15/15 contracts re-executed in v1.0.2 with -Pkotlin.compiler.execution.strategy=in-process [CMD-P08-15]; 4/4 dispatchers unchanged from v1.0.1 [CMD-P08-11])"
+      },
+      {
+        "id": "AC-08",
+        "criterion": "P08 Android AGP 9.4.0 / build-logic / Compose BOM 2026.12.00 / Lint / built-in Kotlin policy gates",
+        "status": "PASS",
+        "evidence": "PASS via CMD-P08-08, CMD-P08-09, CMD-P08-11, CMD-P08-12 (0 errors, 15 warnings), CMD-P08-13 (negative -Pandroid.builtInKotlin=false rejection). Historical CMD-P08-05 NOT_RUN is superseded and not a blocker."
+      },
+      {
+        "id": "AC-09",
+        "criterion": "NDK 28.2.13676358 native compilation & 16 KB ELF alignment gate",
+        "status": "PASS",
+        "evidence": "PASS via CMD-P08-14 (NDK 28.2.13676358 r28c, Clang/LLD 19.0.1, arm64-v8a probe SHA-256 d8d147b6..., 3/3 LOAD segments 0x4000). Historical CMD-P08-05 NOT_RUN is superseded and not a blocker."
+      },
+      {
+        "id": "AC-10",
+        "criterion": "P09 manifest ownership strictly empty (productionModules=[], ownedProductionPaths=[])",
+        "status": "PASS"
+      },
+      {
+        "id": "AC-11",
+        "criterion": "P09 host-executable validation harness rerun against v1.0.1 fixtures",
+        "status": "PASS",
+        "evidence": "14/14 host checks PASS, 0 FAIL; zero P14 dependency"
+      },
+      {
+        "id": "AC-12",
+        "criterion": "P09 physical Android 14-17 device matrix (AUD-T01..AUD-T10) & ARM64 runtime benchmarks (whisper.cpp/llama.cpp)",
+        "status": "NOT RUN",
+        "reason": "No physical ARM64 Android device/emulator available in headless x86_64 container (PHYSICAL_DEVICE_AVAILABILITY.json = NOT_AVAILABLE)"
+      },
+      {
+        "id": "AC-13",
+        "criterion": "No secrets, signing keys, personal audio/data, model weights, compiled binaries (.so/.apk/.aab/.dex/.class), or nested G01/authority ZIPs included",
+        "status": "PASS"
+      },
+      {
+        "id": "AC-14",
+        "criterion": "GitHub branch/commit/push/PR provenance",
+        "status": "DEFERRED",
+        "reason": "Deferred by owner ZIP delivery workflow; no .git metadata or auth in workspace"
+      }
+    ],
+    "notRunOrDeferredItems": [
+      {
+        "id": "AC-12",
+        "criterion": "P09 physical Android 14-17 device matrix (AUD-T01..AUD-T10) & ARM64 runtime benchmarks (whisper.cpp/llama.cpp)",
+        "status": "NOT RUN",
+        "reason": "No physical ARM64 Android device/emulator available in headless x86_64 container (PHYSICAL_DEVICE_AVAILABILITY.json = NOT_AVAILABLE)"
+      },
+      {
+        "id": "AC-14",
+        "criterion": "GitHub branch/commit/push/PR provenance",
+        "status": "DEFERRED",
+        "reason": "Deferred by owner ZIP delivery workflow; no .git metadata or auth in workspace"
+      }
+    ],
+    "validationReportSummary": "# Final G02 Group Validation Report — v1.0.2 Strictly Scoped Final Corrections\n\n- **Package:** `Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip`\n- **Package ID:** `LV-GROUP-02-IMPLEMENTATION-FEASIBILITY` | **Version:** `1.0.2`\n- **Generated:** `2026-12-21T13:46:21Z`\n- **Submission Status:** `SUBMITTED — READY FOR INDEPENDENT REVIEW` (NOT self-approved; no G03 started)\n- **Preserved Prior Candidates (unchanged):**\n  - `Local_Voice_G02_Implementation_and_Feasibility_v1.0.0.zip` (`264,073` B, SHA-256 `4e31146b7fc26df3e6b81d761d0608fe15a474b82c6fadbab78a651c8c51d93c`)\n  - `Local_Voice_G02_Implementation_and_Feasibility_v1.0.1.zip` (`297,644` B, SHA-256 `fb1df8489324de67702732d8786cff2d8145caad687c930b538f349b848c0701`)\n\n## Four Scoped Corrections Completed\n1. **Issue 1 — Strict Unicode / Surrogate Validation (`PASS`):** `Rfc8785Jcs.kt` rejects unpaired high/low surrogates, reversed pairs, and incomplete sequences in both object keys and string values across all public entry points (`assertNoDuplicateKeys`, `canonicalizeJson`, `canonicalizeUtf8`, `canonicalize`).\n2. **Issue 2 — Complete RFC 8785 Appendix B Coverage (`PASS`):** `ContractsUnitTest.kt` tests all **26/26** official RFC 8785 Appendix B IEEE 754 binary64 hex bit patterns (24 finite bit-exact + 2 non-finite rejected).\n3. **Issue 3 — Verified `-Pkotlin.compiler.execution.strategy=in-process` (`PASS`):** `CMD-P08-15` re-ran `:core:contracts:check --rerun-tasks --info` using `-Pkotlin.compiler.execution.strategy=in-process`. Log confirms `i: Finished executing kotlin compiler using IN_PROCESS strategy` twice (`compileKotlin`, `compileTestKotlin`) with no new `kotlin-daemon` log.\n4. **Issue 4 — Historical Ledger Reconciliation (`PASS`):** Preserved `CMD-P08-05` verbatim (`exitCode: null`, `status: \"NOT_RUN\"`) and explicitly marked `HISTORICAL_SUPERSEDED` by `CMD-P08-08/09/11/12/13` (AC-08) and `CMD-P08-14` (AC-09). It is not an outstanding blocker.\n\n## Test & Integrity Summary\n- **P08 JUnit 4:** `19/19 PASS` (`ContractsUnitTest` `15/15` re-run in v1.0.2; `DispatchersUnitTest` `4/4` unchanged from v1.0.1).\n- **P08 AGP 9.4.0 / Lint (AC-08) & NDK 28.2.13676358 16 KB ELF (AC-09):** `PASS` (unchanged from v1.0.1 `CMD-P08-08..14`).\n- **P09 Validation-Only (unchanged):** `14 PASS, 12 NOT_RUN, 0 FAIL`; `productionModules = []`, `ownedProductionPaths = []`.\n- **Architecture & Scope Lock:** `24` prompts, `19` modules, `9` groups, `10/10` CTR schema hashes unchanged, `43/43` P08 production files, zero unrelated edits.\n- **Remaining External Gates:** Physical Android 14-17 device tests (`AUD-T01..AUD-T10`), ARM64 `whisper.cpp`/`llama.cpp` benchmarks (`NOT RUN`), and GitHub upload (`DEFERRED`).\n"
+  },
+  "prohibitedSources": {
+    "patternsChecked": [
+      "Architecture v3.0.0",
+      "Prompt Package v2.3.0",
+      "Prompt Package v2.3.1",
+      "Master Prompt v2.1.x",
+      "parallel-development master packages",
+      "parallel amendment kits",
+      "any unapproved G01 or G02 version"
+    ],
+    "matches": [],
+    "status": "PASS_NONE_FOUND"
+  },
+  "blockers": []
+}

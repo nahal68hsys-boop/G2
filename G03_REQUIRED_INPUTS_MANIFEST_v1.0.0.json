@@ -1,0 +1,99 @@
+{
+  "manifestVersion": "1.0.0",
+  "groupId": "G03",
+  "project": "Universal AI Voice & Writing Assistant — Free Android Edition",
+  "requiredPromptIds": [
+    "P10",
+    "P11"
+  ],
+  "requiredModules": [
+    "M03",
+    "M04"
+  ],
+  "mandatoryExecutionOrder": [
+    "P10",
+    "P11"
+  ],
+  "mandatoryGroupApprovalOrder": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09"
+  ],
+  "requiredApprovedPredecessorGroups": [
+    "G01",
+    "G02"
+  ],
+  "requiredInputs": [
+    {
+      "id": "G01_APPROVED_ZIP",
+      "file": "Local_Voice_G01_Design_Foundation_v1.1.6.zip",
+      "version": "1.1.6",
+      "sizeBytes": 685562,
+      "sha256": "df507c3058a2e7551f92c58110cf756585329391177222d9dce18ca1bd9c7da5",
+      "includedInThisKit": false,
+      "required": true
+    },
+    {
+      "id": "G02_APPROVED_ZIP",
+      "file": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip",
+      "version": "1.0.2",
+      "sizeBytes": 312588,
+      "sha256": "6aba7270ed7daa21f09682d56b1b89053dbe13d4c16e5ab25b8bcf7c8768d23a",
+      "includedInThisKit": false,
+      "required": true
+    },
+    {
+      "id": "MASTER_ARCHITECTURE",
+      "file": "Canonical Master Architecture v3.1.0 (exact source file)",
+      "version": "3.1.0",
+      "sizeBytes": null,
+      "sha256": "96bf3b1386bc58fd74927279556d1689040378d9dc2dcc43e4aeee99c28ff648",
+      "includedInThisKit": false,
+      "required": true
+    },
+    {
+      "id": "PROMPT_PACKAGE",
+      "file": "Original 24-Prompt Package v2.2.0 ZIP",
+      "version": "2.2.0",
+      "sizeBytes": null,
+      "sha256": "3a9f0043779e15aebe7938d2027324bbb1d39c82ba128be09a0bbc0e4c045f7b",
+      "includedInThisKit": false,
+      "required": true
+    },
+    {
+      "id": "MASTER_OPERATING_PROMPT",
+      "file": "Original Master Operating Prompt v2.0.3 (exact source file)",
+      "version": "2.0.3",
+      "sizeBytes": null,
+      "sha256": "846fd5f9dee1fc32b7b596c512a10f6571eaea7a7374abcf6139c30982e7377b",
+      "includedInThisKit": false,
+      "required": true
+    }
+  ],
+  "includedReferenceOnly": [
+    {
+      "file": "G01_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md",
+      "role": "Approval decision reference only; not a replacement for G01 ZIP bytes"
+    },
+    {
+      "file": "G02_APPROVED_BASELINE_REFERENCE.md",
+      "role": "G02 verification/approval summary only; not a replacement for G02 ZIP bytes"
+    }
+  ],
+  "prohibitedSubstitutes": [
+    "Architecture v3.0.0",
+    "Prompt Package v2.3.0",
+    "Prompt Package v2.3.1",
+    "Master Prompt v2.1.x",
+    "parallel-development master packages",
+    "parallel amendment kits",
+    "any unapproved G01 or G02 version"
+  ],
+  "preflightPolicy": "FAIL_CLOSED; no implementation or source edits until all required inputs have exact matching SHA-256, valid archives, and P10/P11/P02 references are identified."
+}

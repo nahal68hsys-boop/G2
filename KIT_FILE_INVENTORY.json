@@ -1,0 +1,61 @@
+{
+  "kit": "G03 Agent Handoff Kit",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "00_START_HERE/README_START_HERE_BN.md",
+      "sizeBytes": 3457,
+      "sha256": "0d6cecce15aa4c68b8982c8c7298a57ab46b77cfa43c37129a13a9d982d343d2"
+    },
+    {
+      "path": "01_AUTHORITY/G01_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md",
+      "sizeBytes": 2992,
+      "sha256": "eae3663434ea4bf816ae6f068abe1353086215aafcdabdbd5160e756a54c25aa"
+    },
+    {
+      "path": "01_AUTHORITY/G02_APPROVED_BASELINE_REFERENCE.md",
+      "sizeBytes": 1672,
+      "sha256": "563c92e0c49b5e3ad6c6fc1de213f6851da1155ab46d1bb5c6e99cba1398fb8f"
+    },
+    {
+      "path": "01_AUTHORITY/G03_REQUIRED_INPUTS_MANIFEST_v1.0.0.json",
+      "sizeBytes": 2856,
+      "sha256": "f3ce1e48519212e3db873bed3771423f3d1d9d1a744a11757f3eaa6c02b1cbd4"
+    },
+    {
+      "path": "01_AUTHORITY/G03_WORK_ORDER_v1.0.0.md",
+      "sizeBytes": 13718,
+      "sha256": "fcf03f3c5d26a8752782ee828a1767de224398d383221ab1d01a672802cc41bd"
+    },
+    {
+      "path": "02_AGENT_PROMPTS/G03_IMPLEMENTATION_LAUNCH_PROMPT_v1.0.0.md",
+      "sizeBytes": 5124,
+      "sha256": "add8377ff128d832dc858ed96112ea8f2a20690a78b9608124d263347d5ab984"
+    },
+    {
+      "path": "02_AGENT_PROMPTS/G03_PREFLIGHT_VERIFICATION_PROMPT_v1.0.0.md",
+      "sizeBytes": 4498,
+      "sha256": "9b12c0fac034c725ea8508f3b2ee8245fdf17b9741921929bed244110e0c8ad2"
+    },
+    {
+      "path": "03_TEMPLATES/G03_COMPLETION_REPORT_TEMPLATE.md",
+      "sizeBytes": 1374,
+      "sha256": "1206e5a19c91b13de6d77e4c9ea81ee84743255c23a5ef736f1d685e57fd4fdd"
+    },
+    {
+      "path": "03_TEMPLATES/G03_FILE_CHANGE_REGISTER_TEMPLATE.md",
+      "sizeBytes": 669,
+      "sha256": "e4a03fbf871bbd190f096b7fdbefa97ddc4e26844b4d5d6de0b86fe0f5a80fff"
+    },
+    {
+      "path": "03_TEMPLATES/G03_PREFLIGHT_REPORT_TEMPLATE.md",
+      "sizeBytes": 1932,
+      "sha256": "da77278780f5a19b1d42fd76fbd620648b0519544b02aa98c587faa1a27ef526"
+    },
+    {
+      "path": "04_REFERENCE/G03_SCOPE_AND_HANDOFF_SUMMARY.md",
+      "sizeBytes": 1073,
+      "sha256": "e60792cf5e05591251078dfbe9875ef87b75b8d2f46b3bcce2e25fa20f9df940"
+    }
+  ]
+}

@@ -1,33 +1,39 @@
-# G02 Handoff — Start Here
+# G03 Agent Handoff Kit v1.0.0
 
-**Repository:** `nahal68hsys-boop/g1-gold`  
-**Handoff branch:** `g02/handoff-v1.0.1`  
-**Current task:** G02 only — P08 followed by P09.
+**Project:** Universal AI Voice & Writing Assistant — Free Android Edition  
+**Group:** G03  
+**Assigned prompts:** P10 → P11  
+**Assigned modules:** M03, M04  
+**Target submission:** `Local_Voice_G03_Native_App_Shell_and_Local_Data_v1.0.0.zip`  
+**Kit state:** `READY_FOR_SOURCE_PREFLIGHT`; implementation must not begin until the preflight passes.
 
-## Required files staged in this branch
+## এজেন্টকে কী দিতে হবে
 
-- `G02_HANDOFF/G02_AGENT_LAUNCH_PROMPT_v1.0.0.md` — complete Text Prompt to paste into the coding agent.
-- `G02_HANDOFF/INPUTS/Local_Voice_G02_Preparation_Package_v1.0.1.zip` — verified G02 preparation ZIP.
-- `G02_HANDOFF/INPUTS/Local_Voice_G02_Preparation_Package_v1.0.1.zip.sha256` — expected ZIP SHA-256.
-- `G02_HANDOFF/INPUTS/G01_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md` — written approval record for the sole G02 predecessor.
-- `G02_HANDOFF/INPUTS/G01_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md.sha256` — approval record checksum.
+এই ZIP-এর সঙ্গে নিচের পাঁচটি মূল source artifact দিতে হবে (অথবা source hash-সহ যাচাইযোগ্যভাবে একই ফাইলগুলোর exact copy):
 
-## G02 Preparation ZIP verification
+1. অনুমোদিত G01 ZIP — `Local_Voice_G01_Design_Foundation_v1.1.6.zip`
+2. অনুমোদিত G02 ZIP — `Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip`
+3. মূল Master Architecture v3.1.0
+4. মূল 24-Prompt Package v2.2.0 ZIP
+5. Original Master Operating Prompt v2.0.3
 
-The original ZIP was uploaded to the repository root on `main`, its byte size and actual SHA-256 were verified, then the same Git blob was placed at the required input path on this handoff branch.
+এই kit-এ কেবল G01 approval record এবং G02 handoff summary দেওয়া হয়েছে। **G01/G02 implementation ZIP, Architecture v3.1.0, Prompt Package v2.2.0 বা Master Operating Prompt v2.0.3-এর bytes এই kit-এ নেই।** এদের জায়গায় কোনো placeholder বা পুরোনো version ব্যবহার করা যাবে না।
 
-- Size: `602,768` bytes.
-- SHA-256: `41e7996f56ebc91c49129d1060930ff15e8b2d3753f29500473078ddff4af8df`.
-- Status: present and checksum-verified at `G02_HANDOFF/INPUTS/Local_Voice_G02_Preparation_Package_v1.0.1.zip`.
+## চালানোর ক্রম
 
-No further owner upload is required for this ZIP.
+1. প্রথমে `02_AGENT_PROMPTS/G03_PREFLIGHT_VERIFICATION_PROMPT_v1.0.0.md` দিন। এজেন্ট শুধু ফাইল খুঁজে, hash/ZIP integrity যাচাই করে এবং P10/P11 source prompt ও P02 project map শনাক্ত করে রিপোর্ট দেবে। এই ধাপে কোনো code edit/implementation নয়।
+2. Preflight `PASS` হলে একই এজেন্টকে `02_AGENT_PROMPTS/G03_IMPLEMENTATION_LAUNCH_PROMPT_v1.0.0.md` দিন। Preflight-এ `STOP/BLOCKED` থাকলে আগে missing/mismatched source ঠিক করতে হবে।
+3. এজেন্ট P10 শেষ করে checkpoint দেবে, তারপর P11 করবে। একটি G03 final ZIP-ই জমা দেবে।
+4. এজেন্টের final status হবে `SUBMITTED — READY FOR INDEPENDENT REVIEW` অথবা `CHANGES_REQUIRED`; এজেন্ট নিজে G03 approve করতে পারবে না।
 
-## G01 predecessor requirement
+## স্থির প্রকল্প সিদ্ধান্ত
 
-The agent must identify `dedicated-g01-repository (2).zip` in the repository root, extract its exact inner path `release/Local_Voice_G01_Design_Foundation_v1.1.6.zip`, and independently verify size `685,562` and SHA-256 `df507c3058a2e7551f92c58110cf756585329391177222d9dce18ca1bd9c7da5`. Never substitute v1.1.5/v1.1.4 or the outer container.
+- ঠিক 24টি prompt: P00–P23; ঠিক 19টি module: M01–M19; ঠিক 9টি group: G01–G09।
+- Group approval order: `G01 → G02 → G03 → G04 → G05 → G06 → G07 → G08 → G09`।
+- G03 = P10 + P11 = M03 + M04। Internal order: `P10 → P11`।
+- G03-এর approved predecessor ZIP: G01 এবং G02—দুটিই।
+- parallel-development amendment/package ও 2.3.x prompt package পরিত্যক্ত ঐতিহাসিক উপাদান; বর্তমান authority নয়।
 
-## Launch sequence
+## এই kit কী নয়
 
-1. Open `G02_HANDOFF/G02_AGENT_LAUNCH_PROMPT_v1.0.0.md`.
-2. Copy its complete text into the coding agent chat.
-3. The agent must first identify all required files and report `PREFLIGHT READY` or `BLOCKED`. It must not start implementation until every required input passes.
+এটি মূল Architecture বা P10/P11 prompt-এর বিকল্প নয়; এটি agent handoff, preflight gate, work order এবং reporting templates। Missing source artifact না পেলে agent-কে কাজ অনুমান করে শুরু করতে দেওয়া যাবে না।

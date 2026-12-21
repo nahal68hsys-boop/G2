@@ -1,5 +1,5 @@
 {
-  "name": "G01 Seed Bundle Checksum Verifier",
-  "description": "Displays the SHA-256 checksum manifest from dedicated-G01-Repository and verifies local bundle files in the browser.",
+  "name": "G03 Preflight Verification Workbench",
+  "description": "Live source-hash, archive-CRC, and baseline inspector for the imported G03 Agent Handoff Kit (Universal AI Voice & Writing Assistant — Free Android Edition).",
   "requestFramePermissions": []
 }
